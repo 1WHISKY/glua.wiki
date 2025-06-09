@@ -1,7 +1,7 @@
 ____
 
 [![Linux only](https://raw.githubusercontent.com/1WHISKY/glua/refs/heads/main/wiki/client.png)](Compatability) $\quad$  **[table](https://wiki.facepunch.com/gmod/table)     $\quad$      [http](https://wiki.facepunch.com/gmod/http).WebSocket( [string](https://wiki.facepunch.com/gmod/string) host, [table](https://wiki.facepunch.com/gmod/table) callbacks = nil, [table](https://wiki.facepunch.com/gmod/table) headers = nil, [table](https://wiki.facepunch.com/gmod/table) cookiejar = nil )**  
-[Search Github](https://github.com/search?q=repo%3A1WHISKY%2Fglua%20http.WebSocket&type=code)    $\quad$   [View Source](../../tree/main/glua/glua/http.lua#L848)  
+[Search Github](https://github.com/search?q=repo%3A1WHISKY%2Fglua%20http.WebSocket&type=code)    $\quad$   [View Source](../../glua/tree/main/glua/glua/http.lua#L848)  
 
 -----
 

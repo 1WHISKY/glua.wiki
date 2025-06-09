@@ -1,5 +1,5 @@
 ## Description
-[View Source](../../tree/main/glua/glua/console.lua)  
+[View Source](../../glua/tree/main/glua/glua/console.lua)  
 
 The console allows you to interact with the lua state using stdin.  
 Requires [cqueues](https://github.com/wahern/cqueues).  

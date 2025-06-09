@@ -1,7 +1,7 @@
 ____
 
 [![Linux and Windows](https://raw.githubusercontent.com/1WHISKY/glua/refs/heads/main/wiki/server_client.png)](Compatability) $\quad$  **[userdata](https://wiki.facepunch.com/gmod/userdata)   $\quad$   [thread](thread).New( [function](https://wiki.facepunch.com/gmod/function) func, [any](https://wiki.facepunch.com/gmod/any) data = nil )**  
-[Search Github](https://github.com/search?q=repo%3A1WHISKY%2Fglua%20thread.New&type=code)   $\quad$   [View Source](../../tree/main/glua/glua/thread.lua#L26)  
+[Search Github](https://github.com/search?q=repo%3A1WHISKY%2Fglua%20thread.New&type=code)   $\quad$   [View Source](../../glua/tree/main/glua/glua/thread.lua#L26)  
 
 -----
 

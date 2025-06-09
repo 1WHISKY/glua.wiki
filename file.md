@@ -1,5 +1,5 @@
 ## Description
-[View Source](../../tree/main/glua/glua/file.lua)  
+[View Source](../../glua/tree/main/glua/glua/file.lua)  
   
 File operations work as described in [file](https://wiki.facepunch.com/gmod/file).   
 Files will be stored and read from `~/.glua/...` or `%LOCALAPPDATA%/.glua/...`  

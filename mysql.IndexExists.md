@@ -1,7 +1,7 @@
 ____
 
 [![Linux and Windows](https://raw.githubusercontent.com/1WHISKY/glua/refs/heads/main/wiki/server_client.png)](Compatability) $\quad$  **[boolean](https://wiki.facepunch.com/gmod/boolean)  $\quad$   [mysql](mysql).IndexExists( [string](https://wiki.facepunch.com/gmod/string) db,  [string](https://wiki.facepunch.com/gmod/string) table, [string](https://wiki.facepunch.com/gmod/string) instance )**  
-[Search Github](https://github.com/search?q=repo%3A1WHISKY%2Fglua%20mysql.IndexExists&type=code)   $\quad$   [View Source](../../tree/main/glua/glua/mysql.lua#L71)  
+[Search Github](https://github.com/search?q=repo%3A1WHISKY%2Fglua%20mysql.IndexExists&type=code)   $\quad$   [View Source](../../glua/tree/main/glua/glua/mysql.lua#L71)  
 
 -----
 

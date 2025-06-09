@@ -1,7 +1,7 @@
 ____
 
 [![Linux and Windows](https://raw.githubusercontent.com/1WHISKY/glua/refs/heads/main/wiki/server_client.png)](Compatability) $\quad$  **[boolean](https://wiki.facepunch.com/gmod/boolean), [string](https://wiki.facepunch.com/gmod/string)   $\quad$   [mysql](mysql).Connect( [string](https://wiki.facepunch.com/gmod/string) database = "",  [string](https://wiki.facepunch.com/gmod/string) user = "root",  [string](https://wiki.facepunch.com/gmod/string) password = "", [string](https://wiki.facepunch.com/gmod/string) host = nil, [number](https://wiki.facepunch.com/gmod/number) port = 3306, [string](https://wiki.facepunch.com/gmod/string) socket = "/run/mysqld/mysqld.sock", [number](https://wiki.facepunch.com/gmod/number) client_flags = nil )**  
-[Search Github](https://github.com/search?q=repo%3A1WHISKY%2Fglua%20mysql.Connect&type=code)   $\quad$   [View Source](../../tree/main/glua/glua/mysql.lua#L24)  
+[Search Github](https://github.com/search?q=repo%3A1WHISKY%2Fglua%20mysql.Connect&type=code)   $\quad$   [View Source](../../glua/tree/main/glua/glua/mysql.lua#L24)  
 
 -----
 

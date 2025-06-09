@@ -1,5 +1,5 @@
 ## Description
-[View Source](../../tree/main/glua/glua/thread.lua)   
+[View Source](../../glua/tree/main/glua/glua/thread.lua)   
   
 Threading functionality is added by [effil](https://github.com/effil/effil).  
 It works by creating an entirely new lua state in a new thread.  

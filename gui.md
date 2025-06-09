@@ -1,5 +1,5 @@
 ## Description
-[View Source](../../tree/main/glua/glua/gui.lua)  
+[View Source](../../glua/tree/main/glua/glua/gui.lua)  
 
 The GUI system allows using draw calls like [surface.DrawLine](https://wiki.facepunch.com/gmod/surface.DrawLine) and display them on a window.   
 The system also handles inputs and keybinds.  

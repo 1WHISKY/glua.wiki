@@ -1,7 +1,7 @@
 ____
 
 [![Linux and Windows](https://raw.githubusercontent.com/1WHISKY/glua/refs/heads/main/wiki/server_client.png)](Compatability) $\quad$  **[table](https://wiki.facepunch.com/gmod/table)  $\quad$   [mysql](mysql).Query( [string](https://wiki.facepunch.com/gmod/string) query )**  
-[Search Github](https://github.com/search?q=repo%3A1WHISKY%2Fglua%20mysql.Query&type=code)   $\quad$   [View Source](../../tree/main/glua/glua/mysql.lua#L34)  
+[Search Github](https://github.com/search?q=repo%3A1WHISKY%2Fglua%20mysql.Query&type=code)   $\quad$   [View Source](../../glua/tree/main/glua/glua/mysql.lua#L34)  
 
 -----
 
