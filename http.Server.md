@@ -144,6 +144,7 @@ $\quad$ 1. **[table](https://wiki.facepunch.com/gmod/table) response**  - HTTP r
 $\quad$ $\quad$ **[number](https://wiki.facepunch.com/gmod/number) status** - Status code to return e.g. `200`   
 $\quad$ $\quad$ **[string](https://wiki.facepunch.com/gmod/string) body** - Response body  
 $\quad$ $\quad$ **[table](https://wiki.facepunch.com/gmod/table) headers** - KeyValue table of HTTP headers response   
+$\quad$ $\quad$ **[string](https://wiki.facepunch.com/gmod/string) contenttype** - content-type to respond with. Defaults to `text/html`   
 
 
 **[function](https://wiki.facepunch.com/gmod/function) onerror**  
@@ -152,7 +153,7 @@ $\quad$ Be careful with what you choose to log, bots and crawlers can quickly fi
 $\quad$ Function argument(s):   
 $\quad$ 1. **[table](https://wiki.facepunch.com/gmod/table) error**  - error object:   
 $\quad$ $\quad$ **[string](https://wiki.facepunch.com/gmod/string) error** - Error message  
-$\quad$ $\quad$ **[string](https://wiki.facepunch.com/gmod/string) error_function** - Function that caused the error. `"onstream"` means the error probably occured in you onrequest function  
+$\quad$ $\quad$ **[string](https://wiki.facepunch.com/gmod/string) error_function** - Function that caused the error. `"onstream"` means the error probably occured in your onrequest function  
 $\quad$ $\quad$ **[table](https://wiki.facepunch.com/gmod/table) request** - Request that caused the error. `nil` if the error occurred before the request could be captured   
 $\quad$ $\quad$ **[table](https://wiki.facepunch.com/gmod/table) server** - Server object where the error occurred   
 $\quad$ $\quad$ **[table](https://wiki.facepunch.com/gmod/table) stream** - Client that caused the error   
