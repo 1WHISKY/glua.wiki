@@ -16,7 +16,7 @@ Returns whether the given file is a symlink
   gamepath to read from
 
 ## Returns
-1. **[string](https://wiki.facepunch.com/gmod/string)**  
+1. **[string](https://wiki.facepunch.com/gmod/string) or [boolean](https://wiki.facepunch.com/gmod/boolean)**  
     The path the symlink points to or `false` if its not a symlink  
     Returns `nil` if an error occured e.g. permission denied
     
