@@ -16,6 +16,7 @@ Reference
     - [IsActive](console.IsActive)
 - **[file](file)**
     - [Details](file.Details)  
+    - [Find](file.Find)  
     - [GetPath](file.GetPath)  
 - **[gui](gui)**
     - [ExitOnClose](gui.ExitOnClose)   
