@@ -15,8 +15,8 @@ Reference
     - [Disable](console.Disable)
     - [IsActive](console.IsActive)
 - **[file](file)**
+    - [Details](file.Details)  
     - [GetPath](file.GetPath)  
-    - [IsSymlink](file.IsSymlink)  
 - **[gui](gui)**
     - [ExitOnClose](gui.ExitOnClose)   
     - [SetWidth](gui.SetWidth)   
