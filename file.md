@@ -7,8 +7,7 @@ Should also work on windows, but is untested.
   
 > [!NOTE]
 > The [luafilesystem](https://luarocks.org/modules/hisham/luafilesystem) module is optional, but recommended and installed by default.  
-> It is required for [file.Find
-](https://wiki.facepunch.com/gmod/file.Find) and [file.Time](https://wiki.facepunch.com/gmod/file.Time)   
+> It is required for [file.Find](https://wiki.facepunch.com/gmod/file.Find), [file.Details](../file.Details) and [file.Time](https://wiki.facepunch.com/gmod/file.Time)   
 ## Changes
 - Most restrictions won't apply, e.g. you can create files with any extension  
 - The `gamePath` parameter is optional and will default to `"DATA"`  
