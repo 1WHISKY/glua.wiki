@@ -18,7 +18,7 @@ See [lfs.symlinkattributes](https://lunarmodules.github.io/luafilesystem/manual.
 
 ## Returns
 1. **[table](https://wiki.facepunch.com/gmod/table)**  
-    Details about the file or nil if its invalid
+    Details about the file or `nil` if its invalid
     
 ## Example
 Details of a symlink
@@ -75,7 +75,7 @@ Output:
 ```  
 <br/>
 
-Reading a invalid file
+Details of a invalid file
 
 ```lua
 print(file.Details("/does/not/exist", "ROOT"))
